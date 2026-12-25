@@ -173,6 +173,7 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-r
 .notes p { color: var(--field-soft); }
 .other { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr); gap: 12px 48px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--field-line); }
 .other p { max-width: 620px; color: var(--field-soft); }
+.links { display: flex; flex-wrap: wrap; gap: 0 28px; }
 .other a { display: inline-flex; align-items: center; min-height: 44px; color: #fff; font-weight: 660; }
 
 /* Compétences */
