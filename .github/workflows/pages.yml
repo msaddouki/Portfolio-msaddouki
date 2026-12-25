@@ -1,0 +1,56 @@
+name: Site
+
+# Chaque push est contrôlé. Seule la branche main est déployée sur GitHub Pages
+# (Settings > Pages > Source : GitHub Actions).
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Contrôles
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+      - name: HTML valide
+        run: npx --yes html-validate@11.30.0 site/index.html
+      - name: Fichiers et ancres référencés
+        run: python3 tools/check_links.py site
+
+  deploy:
+    name: Déploiement
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    # Un déploiement à la fois, sans interrompre celui qui est en cours.
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Version affichée en pied de page
+        run: |
+          sed -i "s|<span id=\"version\">locale</span>|<span id=\"version\">${GITHUB_SHA::7}</span>|" site/index.html
+          grep -q "${GITHUB_SHA::7}" site/index.html
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>msaddouki, Lead DevOps / MLOps Engineer à Lyon</title>
+<meta name="description" content="Portfolio de msaddouki, Lead DevOps / MLOps Engineer à Lyon : Kubernetes, AWS, Terraform, GitLab CI, Argo CD, LLM on-premise avec vLLM et pipelines RAG.">
+<link rel="canonical" href="https://msaddouki.github.io/Portfolio-msaddouki/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://msaddouki.github.io/Portfolio-msaddouki/">
+<meta property="og:title" content="msaddouki, Lead DevOps / MLOps Engineer">
+<meta property="og:description" content="Du cluster Kubernetes au LLM on-premise : parcours, projets et compétences.">
+<meta property="og:image" content="https://msaddouki.github.io/Portfolio-msaddouki/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#parcours">Aller au contenu</a>
+
+<header class="hero">
+<div class="hero-in">
+<nav class="top" aria-label="Navigation principale">
+<a class="name" href="#parcours">msaddouki</a>
+<a href="#parcours">Parcours</a>
+<a href="#projets">Projets</a>
+<a href="#competences">Compétences</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="pitch">
+<h1>Lead DevOps&nbsp;/ MLOps Engineer</h1>
+<p class="lead">Je construis et j’automatise des plateformes, du cluster Kubernetes au LLM on-premise. Aujourd’hui chez FIDUCIAL, à Lyon, où je pilote la plateforme IA interne.</p>
+<div class="actions">
+<a class="btn main" href="#projets">Voir les projets</a>
+<a class="btn" href="https://github.com/msaddouki">GitHub</a>
+</div>
+</div>
+</div>
+<div class="scene">
+<svg viewBox="0 0 800 900" preserveAspectRatio="xMinYMid slice" role="img" aria-labelledby="scene-t"><title id="scene-t">Vue du ciel de Lyon : le Rhône, marqué DevOps, et la Saône, marquée MLOps, confluent. Des péniches chargées de conteneurs descendent le courant.</title>
+<defs>
+<linearGradient id="mix" gradientUnits="userSpaceOnUse" x1="0" y1="600" x2="0" y2="900"><stop offset="0" stop-color="var(--saone)"/><stop offset="1" stop-color="var(--rhone)"/></linearGradient>
+<path id="rh" d="M600,-80 C640,90 520,200 565,340 S490,560 470,700 S450,880 455,1080"/><path id="sa" d="M190,-80 C130,60 270,170 215,310 S330,560 372,690 S385,880 380,1080"/>
+<g id="tr"><circle class="cast" cx="6" cy="7" r="11"/><circle class="tree" r="11"/><circle class="tree2" cx="-3" cy="-3.5" r="6"/></g>
+<g id="box"><path d="M-17-9H17V9H-17z"/><path class="ribs" fill="none" d="M-12-9V9M-6-9V9M0-9V9M6-9V9M12-9V9"/></g>
+<g id="barge"><path class="cast" d="M-68-36H68L98-12 68 12H-68z"/><path class="hull" d="M-80-24H58Q80-20 88 0 80 20 58 24H-80Q-86 0-80-24z"/><path class="hold" d="M-76-20H56Q74-16 80 0 74 16 56 20H-76z"/></g>
+<g id="cab"><path class="cabin" d="M-74-13H-52V13H-74z"/><path class="glass" d="M-56-10H-52V10H-56z"/></g>
+</defs>
+<g fill="none"><use href="#rh" class="quay" stroke-width="150"/><use href="#sa" class="quay" stroke-width="124"/>
+<use href="#rh" class="wall" stroke-width="130"/><use href="#sa" class="wall" stroke-width="104"/>
+<use href="#sa" stroke="url(#mix)" stroke-width="98"/><use href="#rh" class="water" stroke-width="124"/>
+<use href="#sa" stroke="url(#mix)" stroke-width="98" stroke-dasharray="720 2000" />
+<use href="#rh" class="ripple" x="-40" stroke-dasharray="46 120"/>
+<use href="#rh" class="ripple" x="42" stroke-dasharray="30 150"/>
+<use href="#rh" class="ripple" x="22" stroke-dasharray="18 210"/>
+<use href="#sa" class="ripple" x="-32" stroke-dasharray="34 130"/>
+<use href="#sa" class="ripple" x="31" stroke-dasharray="44 160"/>
+</g>
+<text class="river-name" dy="17"><textPath href="#rh" startOffset="195">DevOps</textPath></text>
+<text class="river-name" dy="17"><textPath href="#sa" startOffset="205">MLOps</textPath></text>
+<use href="#tr" transform="translate(832 18) scale(0.87)"/>
+<use href="#tr" transform="translate(702 91) scale(0.88)"/>
+<use href="#tr" transform="translate(823 131) scale(0.94)"/>
+<use href="#tr" transform="translate(784 164) scale(0.95)"/>
+<use href="#tr" transform="translate(744 202) scale(0.81)"/>
+<use href="#tr" transform="translate(766 230) scale(1.11)"/>
+<use href="#tr" transform="translate(109 263) scale(0.94)"/>
+<use href="#tr" transform="translate(142 265) scale(1.14)"/>
+<use href="#tr" transform="translate(392 294) scale(0.83)"/>
+<use href="#tr" transform="translate(127 309) scale(0.82)"/>
+<use href="#tr" transform="translate(669 324) scale(0.88)"/>
+<use href="#tr" transform="translate(701 342) scale(1.12)"/>
+<use href="#tr" transform="translate(813 374) scale(1.24)"/>
+<use href="#tr" transform="translate(727 402) scale(1.06)"/>
+<use href="#tr" transform="translate(815 408) scale(0.98)"/>
+<use href="#tr" transform="translate(113 425) scale(1.19)"/>
+<use href="#tr" transform="translate(128 517) scale(0.96)"/>
+<use href="#tr" transform="translate(161 518) scale(1.13)"/>
+<use href="#tr" transform="translate(712 537) scale(0.93)"/>
+<use href="#tr" transform="translate(749 533) scale(0.81)"/>
+<use href="#tr" transform="translate(679 563) scale(0.89)"/>
+<use href="#tr" transform="translate(730 563) scale(0.83)"/>
+<use href="#tr" transform="translate(224 595) scale(1.09)"/>
+<use href="#tr" transform="translate(750 593) scale(1.03)"/>
+<use href="#tr" transform="translate(108 609) scale(1.13)"/>
+<use href="#tr" transform="translate(175 614) scale(1.05)"/>
+<use href="#tr" transform="translate(599 611) scale(0.87)"/>
+<use href="#tr" transform="translate(124 648) scale(0.92)"/>
+<use href="#tr" transform="translate(108 679) scale(1.00)"/>
+<use href="#tr" transform="translate(224 675) scale(1.21)"/>
+<use href="#tr" transform="translate(631 693) scale(0.88)"/>
+<use href="#tr" transform="translate(187 728) scale(0.93)"/>
+<use href="#tr" transform="translate(650 721) scale(0.83)"/>
+<use href="#tr" transform="translate(200 761) scale(0.82)"/>
+<use href="#tr" transform="translate(570 789) scale(1.09)"/>
+<use href="#tr" transform="translate(314 821) scale(0.96)"/>
+<use href="#tr" transform="translate(202 852) scale(0.97)"/>
+<use href="#tr" transform="translate(560 875) scale(0.98)"/>
+<path class="cast" d="M320,-30 317,26 266,24 269,-33zM316,-35 313,21 262,19 265,-38zM406,-22 387,31 339,14 358,-39zM402,-27 383,26 335,9 354,-44zM473,-28 476,29 425,31 422,-25zM469,-33 472,24 421,26 418,-30zM818,-29 820,21 786,23 783,-28zM814,-34 816,16 782,18 779,-33zM748,29 695,28 695,-3 749,-2zM744,24 691,23 691,-8 745,-7zM529,20 522,75 473,68 480,14zM525,15 518,70 469,63 476,9zM326,26 342,83 290,98 274,40zM322,21 338,78 286,93 270,35zM406,28 422,82 374,96 358,43zM402,23 418,77 370,91 354,38zM776,42 768,92 733,86 742,36zM772,37 764,87 729,81 738,31zM487,71 471,127 421,113 437,56zM483,66 467,122 417,108 433,51zM825,91 815,143 779,135 789,83zM821,86 811,138 775,130 785,78zM345,95 362,154 308,169 292,110zM341,90 358,149 304,164 288,105zM419,97 435,154 384,168 368,111zM415,92 431,149 380,163 364,106zM716,125 706,173 678,167 688,118zM712,120 702,168 674,162 684,113zM773,120 764,167 736,162 746,114zM769,115 760,162 732,157 742,109zM145,170 96,185 86,151 134,136zM141,165 92,180 82,146 130,131zM500,140 487,193 440,181 453,128zM496,135 483,188 436,176 449,123zM379,161 389,220 336,229 326,171zM375,156 385,215 332,224 322,166zM452,188 444,244 395,237 402,181zM448,183 440,239 391,232 398,176zM711,187 699,237 670,231 682,180zM707,182 695,232 666,226 678,175zM855,228 807,213 818,180 866,195zM851,223 803,208 814,175 862,190zM162,233 109,243 102,207 155,197zM158,228 105,238 98,202 151,192zM401,232 400,290 347,289 349,230zM397,227 396,285 343,284 345,225zM759,238 747,284 715,276 727,230zM755,233 743,279 711,271 723,225zM477,247 474,307 420,304 423,244zM473,242 470,302 416,299 419,239zM701,289 652,283 656,249 705,255zM697,284 648,278 652,244 701,250zM762,280 774,330 746,337 734,287zM758,275 770,325 742,332 730,282zM354,293 345,346 297,338 306,284zM350,288 341,341 293,333 302,279zM816,306 827,358 791,366 780,314zM812,301 823,353 787,361 776,309zM422,336 407,390 358,376 373,322zM418,331 403,385 354,371 369,317zM484,330 497,388 445,399 432,341zM480,325 493,383 441,394 428,336zM780,384 729,388 727,359 778,355zM776,379 725,383 723,354 774,350zM138,398 87,400 85,364 137,362zM134,393 83,395 81,359 133,357zM333,351 340,407 291,414 283,358zM329,346 336,402 287,409 279,353zM722,411 671,415 668,380 719,376zM718,406 667,410 664,375 715,371zM448,391 443,447 392,442 398,386zM444,386 439,442 388,437 394,381zM342,406 376,456 330,487 297,436zM338,401 372,451 326,482 293,431zM815,462 765,457 767,429 817,433zM811,457 761,452 763,424 813,428zM727,476 680,469 684,442 731,449zM723,471 676,464 680,437 727,444zM145,487 100,504 91,479 135,462zM141,482 96,499 87,474 131,457zM857,502 810,494 815,467 861,475zM853,497 806,489 811,462 857,470zM787,476 778,523 750,517 760,470zM783,471 774,518 746,512 756,465zM694,488 680,535 653,527 667,480zM690,483 676,530 649,522 663,475zM119,537 145,578 122,593 95,552zM115,532 141,573 118,588 91,547zM231,574 188,605 169,580 213,549zM227,569 184,600 165,575 209,544zM829,553 812,603 777,591 795,541zM825,548 808,598 773,586 791,536zM656,622 609,598 623,571 669,595zM652,617 605,593 619,566 665,590zM274,642 232,671 216,647 258,618zM270,637 228,666 212,642 254,613zM693,661 646,639 659,613 706,635zM689,656 642,634 655,608 702,630zM191,640 219,682 194,698 166,656zM187,635 215,677 190,693 162,651zM616,699 568,678 583,645 631,666zM612,694 564,673 579,640 627,661zM754,659 729,702 699,685 724,642zM750,654 725,697 695,680 720,637zM308,694 263,718 246,687 291,663zM304,689 259,713 242,682 287,658zM174,713 134,742 117,719 157,691zM170,708 130,737 113,714 153,686zM602,711 592,764 556,757 565,705zM598,706 588,759 552,752 561,700zM286,761 238,775 228,742 276,728zM282,756 234,770 224,737 272,723zM718,774 665,767 669,737 722,744zM714,769 661,762 665,732 718,739zM112,737 139,778 115,793 88,752zM108,732 135,773 111,788 84,747zM193,792 145,807 137,780 184,765zM189,787 141,802 133,775 180,760zM334,790 288,799 283,772 329,763zM330,785 284,794 279,767 325,758zM639,802 587,794 591,764 643,772zM635,797 583,789 587,759 639,767zM238,836 185,839 183,801 236,799zM234,831 181,834 179,796 232,794zM687,797 680,850 643,845 650,792zM683,792 676,845 639,840 646,787zM305,852 258,854 257,821 304,819zM301,847 254,849 253,816 300,814zM167,852 164,903 129,900 132,850zM163,847 160,898 125,895 128,845zM669,893 618,891 619,862 670,864zM665,888 614,886 615,857 666,859zM266,914 217,912 218,877 268,880zM262,909 213,907 214,872 264,875zM323,887 322,934 294,933 296,886zM319,882 318,929 290,928 292,881zM149,905 146,959 109,957 112,903zM145,900 142,954 105,952 108,898zM604,946 551,947 550,916 604,915zM600,941 547,942 546,911 600,910z"/>
+<path class="court" d="M299,-28 297,4 271,2 273,-30zM382,-25 372,6 347,-3 358,-33zM453,-25 455,7 429,8 427,-24zM507,21 503,51 478,48 482,17zM309,32 318,64 291,72 282,39zM390,33 399,64 374,71 365,41zM464,70 455,102 428,94 437,62zM328,101 337,135 310,142 300,109zM402,103 411,135 385,142 375,110zM478,139 470,169 446,162 454,133zM360,166 366,199 339,204 333,171zM431,189 426,220 400,216 405,185zM380,234 380,267 352,267 353,233zM455,249 454,283 426,282 427,248zM333,292 327,323 302,318 308,288zM399,334 390,365 365,358 374,327zM466,335 474,368 447,374 439,341zM314,355 319,386 293,390 289,359zM427,392 424,423 397,421 401,389zM331,414 350,443 326,458 307,430z"/>
+<path class="r1" d="M318,16 334,73 318,64 309,32zM398,18 414,72 399,64 390,33zM337,85 354,144 337,135 328,101zM411,87 427,144 411,135 402,103zM126,126 137,160 118,147 118,147zM147,187 154,223 136,208 136,208zM754,270 766,320 752,323 740,274zM808,296 819,348 798,338 793,314zM476,320 489,378 474,368 466,335zM334,396 368,446 350,443 331,414zM322,477 289,426 307,430 326,458zM111,527 137,568 125,575 99,534zM114,583 87,542 99,534 125,575zM648,612 601,588 608,575 655,598zM183,630 211,672 199,680 170,638zM186,688 158,646 170,638 199,680zM721,692 691,675 713,672 713,672zM255,708 238,677 259,686 259,686zM283,653 300,684 280,675 280,675zM268,718 278,751 260,738 260,738zM104,727 131,768 119,776 92,735zM107,783 80,742 92,735 119,776z"/>
+<path class="r2" d="M258,14 261,-43 273,-30 271,2zM261,-43 312,-40 299,-28 273,-30zM331,4 350,-49 358,-33 347,-3zM350,-49 398,-32 382,-25 358,-33zM417,21 414,-35 427,-24 429,8zM414,-35 465,-38 453,-25 427,-24zM778,13 775,-38 793,-25 794,-2zM775,-38 810,-39 793,-25 793,-25zM687,-13 741,-12 741,3 687,2zM465,58 472,4 482,17 478,48zM472,4 521,10 507,21 482,17zM282,88 266,30 282,39 291,72zM266,30 318,16 309,32 282,39zM366,86 350,33 365,41 374,71zM350,33 398,18 390,33 365,41zM725,76 734,26 749,42 745,65zM734,26 768,32 749,42 749,42zM413,103 429,46 437,62 428,94zM429,46 479,61 464,70 437,62zM771,125 781,73 796,91 792,115zM781,73 817,81 796,91 796,91zM300,159 284,100 300,109 310,142zM284,100 337,85 328,101 300,109zM376,158 360,101 375,110 385,142zM360,101 411,87 402,103 375,110zM670,157 680,108 694,112 684,160zM728,152 738,104 751,107 742,154zM88,175 78,141 96,154 96,154zM78,141 126,126 118,147 96,154zM432,171 445,118 454,133 446,162zM445,118 492,130 478,139 454,133zM328,219 318,161 333,171 339,204zM318,161 371,151 360,166 333,171zM387,227 394,171 405,185 400,216zM394,171 444,178 431,189 405,185zM662,221 674,170 688,174 677,224zM799,203 810,170 817,191 817,191zM810,170 858,185 839,198 817,191zM101,233 94,197 112,212 112,212zM94,197 147,187 136,208 112,212zM339,279 341,220 353,233 352,267zM341,220 393,222 380,234 353,233zM707,266 719,220 732,236 726,258zM719,220 751,228 732,236 732,236zM412,294 415,234 427,248 426,282zM415,234 469,237 455,249 427,248zM644,273 648,239 659,258 659,258zM648,239 697,245 682,260 659,258zM738,327 726,277 740,274 752,323zM289,328 298,274 308,288 302,318zM298,274 346,283 333,292 308,288zM783,356 772,304 793,314 798,338zM772,304 808,296 793,314 793,314zM350,366 365,312 374,327 365,358zM365,312 414,326 399,334 374,327zM437,389 424,331 439,341 447,374zM424,331 476,320 466,335 439,341zM719,349 770,345 771,360 720,363zM79,390 77,354 92,372 92,372zM77,354 129,352 116,371 92,372zM283,404 275,348 289,359 293,390zM275,348 325,341 314,355 289,359zM663,405 660,370 675,387 675,387zM660,370 711,366 699,385 675,387zM384,432 390,376 401,389 397,421zM390,376 440,381 427,392 401,389zM289,426 334,396 331,414 307,430zM759,419 809,423 808,437 758,433zM676,432 723,439 721,453 674,446zM83,469 127,452 132,465 87,481zM807,457 853,465 851,479 804,471zM742,507 752,460 766,463 756,510zM645,517 659,470 672,474 658,521zM161,570 205,539 214,551 171,583zM769,581 787,531 799,550 791,573zM787,531 821,543 799,550 799,550zM615,561 661,585 655,598 608,575zM208,637 250,608 258,620 216,649zM651,603 698,625 691,638 645,616zM560,668 575,635 581,657 581,657zM575,635 623,656 603,667 581,657zM691,675 716,632 724,652 713,672zM716,632 746,649 724,652 724,652zM238,677 283,653 280,675 259,686zM109,709 149,681 157,692 118,721zM548,747 557,695 573,712 569,737zM557,695 594,701 573,712 573,712zM230,765 220,732 238,745 238,745zM220,732 268,718 260,738 238,745zM661,727 714,734 712,749 659,742zM129,770 176,755 181,768 133,783zM275,762 321,753 324,767 278,775zM583,754 635,762 633,777 581,769zM177,829 175,791 190,809 190,809zM175,791 228,789 215,808 190,809zM635,835 642,782 659,799 655,823zM642,782 679,787 659,799 659,799zM250,844 249,811 262,827 262,827zM249,811 296,809 284,826 262,827zM121,890 124,840 141,855 139,878zM124,840 159,842 141,855 141,855zM611,852 662,854 661,868 610,867zM209,902 210,867 223,885 223,885zM210,867 260,870 246,886 223,885zM286,923 288,876 301,876 300,923zM101,947 104,893 121,908 120,933zM104,893 141,895 121,908 121,908zM542,906 596,905 596,921 542,921z"/>
+<path class="r3" d="M312,-40 309,16 297,4 299,-28zM309,16 258,14 271,2 297,4zM398,-32 379,21 372,6 382,-25zM379,21 331,4 347,-3 372,6zM465,-38 468,19 455,7 453,-25zM468,19 417,21 429,8 455,7zM810,-39 812,11 794,-2 793,-25zM812,11 778,13 794,-2 794,-2zM740,19 687,18 687,2 741,3zM521,10 514,65 503,51 507,21zM514,65 465,58 478,48 503,51zM334,73 282,88 291,72 318,64zM414,72 366,86 374,71 399,64zM768,32 760,82 745,65 749,42zM760,82 725,76 745,65 745,65zM479,61 463,117 455,102 464,70zM463,117 413,103 428,94 455,102zM817,81 807,133 792,115 796,91zM807,133 771,125 792,115 792,115zM354,144 300,159 310,142 337,135zM427,144 376,158 385,142 411,135zM708,115 698,163 684,160 694,112zM765,110 756,157 742,154 751,107zM137,160 88,175 96,154 118,147zM492,130 479,183 470,169 478,139zM479,183 432,171 446,162 470,169zM371,151 381,210 366,199 360,166zM381,210 328,219 339,204 366,199zM444,178 436,234 426,220 431,189zM436,234 387,227 400,216 426,220zM703,177 691,227 677,224 688,174zM847,218 799,203 817,191 839,198zM858,185 847,218 839,198 839,198zM154,223 101,233 112,212 136,208zM393,222 392,280 380,267 380,234zM392,280 339,279 352,267 380,267zM751,228 739,274 726,258 732,236zM739,274 707,266 726,258 726,258zM469,237 466,297 454,283 455,249zM466,297 412,294 426,282 454,283zM693,279 644,273 659,258 682,260zM697,245 693,279 682,260 682,260zM346,283 337,336 327,323 333,292zM337,336 289,328 302,318 327,323zM819,348 783,356 798,338 798,338zM414,326 399,380 390,365 399,334zM399,380 350,366 365,358 390,365zM489,378 437,389 447,374 474,368zM772,374 721,378 720,363 771,360zM130,388 79,390 92,372 116,371zM129,352 130,388 116,371 116,371zM325,341 332,397 319,386 314,355zM332,397 283,404 293,390 319,386zM714,401 663,405 675,387 699,385zM711,366 714,401 699,385 699,385zM440,381 435,437 424,423 427,392zM435,437 384,432 397,421 424,423zM368,446 322,477 326,458 350,443zM807,452 757,447 758,433 808,437zM719,466 672,459 674,446 721,453zM137,477 92,494 87,481 132,465zM849,492 802,484 804,471 851,479zM779,466 770,513 756,510 766,463zM686,478 672,525 658,521 672,474zM223,564 180,595 171,583 214,551zM821,543 804,593 791,573 799,550zM804,593 769,581 791,573 791,573zM266,632 224,661 216,649 258,620zM685,651 638,629 645,616 691,638zM608,689 560,668 581,657 603,667zM623,656 608,689 603,667 603,667zM746,649 721,692 713,672 724,652zM300,684 255,708 259,686 280,675zM166,703 126,732 118,721 157,692zM594,701 584,754 569,737 573,712zM584,754 548,747 569,737 569,737zM278,751 230,765 238,745 260,738zM710,764 657,757 659,742 712,749zM185,782 137,797 133,783 181,768zM326,780 280,789 278,775 324,767zM631,792 579,784 581,769 633,777zM230,826 177,829 190,809 215,808zM228,789 230,826 215,808 215,808zM679,787 672,840 655,823 659,799zM672,840 635,835 655,823 655,823zM297,842 250,844 262,827 284,826zM296,809 297,842 284,826 284,826zM159,842 156,893 139,878 141,855zM156,893 121,890 139,878 139,878zM661,883 610,881 610,867 661,868zM258,904 209,902 223,885 246,886zM260,870 258,904 246,886 246,886zM315,877 314,924 300,923 301,876zM141,895 138,949 120,933 121,908zM138,949 101,947 120,933 120,933zM596,936 543,937 542,921 596,921z"/>
+<g transform="translate(438 520) rotate(-8)"><path class="court" d="M-44-52H44V30L14 66H-10L-44 20z"/>
+<path class="cast" d="M-33-41h34v18h-34z"/><use href="#box" class="k1" x="-20" y="-36"/>
+<path class="cast" d="M7-41h34v18h-34z"/><use href="#box" class="k2" x="20" y="-36"/>
+<path class="cast" d="M-33-19h34v18h-34z"/><use href="#box" class="k4" x="-20" y="-14"/>
+<path class="cast" d="M7-19h34v18h-34z"/><use href="#box" class="k3" x="20" y="-14"/>
+<path class="cast" d="M-31+3h34v18h-34z"/><use href="#box" class="k5" x="-18" y="8"/>
+<path class="cast" d="M7+3h34v18h-34z"/><use href="#box" class="k2" x="20" y="8"/>
+<path class="cast" d="M-11+26h34v18h-34z"/><use href="#box" class="k1" x="2" y="31"/>
+<path class="cast" d="M-40-20H92v7H-40zM-40 6H92v7H-40z"/><path class="crane" d="M-46-28H88v7H-46zM-46-2H88v7H-46zM56-28h7V5h-7z"/><path class="hull" d="M50-19h19V-4H50z"/></g>
+<g class="boat on-rhone p4"><use href="#barge"/><use href="#cab"/>
+<use href="#box" class="k3" x="-31" y="-9.5"/>
+<use href="#box" class="k4" x="-31" y="9.5"/>
+<use href="#box" class="k1" x="5" y="-9.5"/>
+<use href="#box" class="k3" x="5" y="9.5"/>
+<use href="#box" class="k2" x="41" y="-9.5"/>
+<use href="#box" class="k5" x="41" y="9.5"/>
+</g>
+<g class="boat on-rhone p1"><use href="#barge"/><use href="#cab"/>
+<use href="#box" class="k1" x="-31" y="-9.5"/>
+<use href="#box" class="k2" x="-31" y="9.5"/>
+<use href="#box" class="k3" x="5" y="-9.5"/>
+<use href="#box" class="k1" x="5" y="9.5"/>
+<use href="#box" class="k2" x="41" y="-9.5"/>
+<use href="#box" class="k4" x="41" y="9.5"/>
+</g>
+<g class="boat on-saone p1"><use href="#barge"/><use href="#cab"/>
+<use href="#box" class="k2" x="-31" y="-9.5"/>
+<use href="#box" class="k3" x="-31" y="9.5"/>
+<use href="#box" class="k5" x="5" y="-9.5"/>
+<use href="#box" class="k1" x="5" y="9.5"/>
+<use href="#box" class="k3" x="41" y="-9.5"/>
+<use href="#box" class="k2" x="41" y="9.5"/>
+</g>
+<g class="boat on-saone p2"><use href="#barge"/><use href="#cab"/>
+<use href="#box" class="k4" x="-31" y="-9.5"/>
+<use href="#box" class="k1" x="-31" y="9.5"/>
+<use href="#box" class="k2" x="5" y="-9.5"/>
+<use href="#box" class="k3" x="5" y="9.5"/>
+<use href="#box" class="k1" x="41" y="-9.5"/>
+<use href="#box" class="k5" x="41" y="9.5"/>
+</g>
+<g class="boat on-rhone p2"><use href="#barge"/><use href="#cab"/>
+<use href="#box" class="k5" x="-31" y="-9.5"/>
+<use href="#box" class="k3" x="-31" y="9.5"/>
+<use href="#box" class="k1" x="5" y="-9.5"/>
+<use href="#box" class="k2" x="5" y="9.5"/>
+<use href="#box" class="k4" x="41" y="-9.5"/>
+<use href="#box" class="k1" x="41" y="9.5"/>
+</g>
+<g class="boat on-saone p3"><use href="#barge"/><use href="#cab"/>
+<use href="#box" class="k1" x="-31" y="-9.5"/>
+<use href="#box" class="k4" x="-31" y="9.5"/>
+<use href="#box" class="k3" x="5" y="-9.5"/>
+<use href="#box" class="k2" x="5" y="9.5"/>
+<use href="#box" class="k5" x="41" y="-9.5"/>
+<use href="#box" class="k3" x="41" y="9.5"/>
+</g>
+<path class="cast" transform="translate(604 84) rotate(192)" d="M-70 -13H70v26H-70z"/>
+<g transform="translate(599 73) rotate(192)"><path class="deck" d="M-84 -13H84v26H-84z"/><path class="rail" fill="none" d="M-84 -8H84M-84 8H84"/></g>
+<path class="cast" transform="translate(194 88) rotate(164)" d="M-58 -13H58v26H-58z"/>
+<g transform="translate(189 77) rotate(164)"><path class="deck" d="M-72 -13H72v26H-72z"/><path class="rail" fill="none" d="M-72 -8H72M-72 8H72"/></g>
+<path class="cast" transform="translate(243 484) rotate(150)" d="M-58 -13H58v26H-58z"/>
+<g transform="translate(238 473) rotate(150)"><path class="deck" d="M-72 -13H72v26H-72z"/><path class="rail" fill="none" d="M-72 -8H72M-72 8H72"/></g>
+<path class="cast" transform="translate(580 404) rotate(177)" d="M-70 -13H70v26H-70z"/>
+<g transform="translate(575 393) rotate(177)"><path class="deck" d="M-84 -13H84v26H-84z"/><path class="rail" fill="none" d="M-84 -8H84M-84 8H84"/></g>
+<g class="tag on-rhone p4"><rect x="42" y="-18" width="128" height="36" rx="4"/><text x="106" y="7.5" text-anchor="middle">Terraform</text></g>
+<g class="tag on-rhone p1"><rect x="42" y="-18" width="140" height="36" rx="4"/><text x="112" y="7.5" text-anchor="middle">Kubernetes</text></g>
+<g class="tag on-saone p1"><rect x="-112" y="-18" width="70" height="36" rx="4"/><text x="-77" y="7.5" text-anchor="middle">vLLM</text></g>
+<g class="tag on-saone p2"><rect x="-101" y="-18" width="59" height="36" rx="4"/><text x="-71" y="7.5" text-anchor="middle">RAG</text></g>
+<g class="tag on-rhone p2"><rect x="42" y="-18" width="105" height="36" rx="4"/><text x="95" y="7.5" text-anchor="middle">Argo CD</text></g>
+<g class="tag on-saone p3"><rect x="-101" y="-18" width="59" height="36" rx="4"/><text x="-71" y="7.5" text-anchor="middle">n8n</text></g>
+</svg>
+</div>
+</header>
+
+<main>
+<section class="band" id="parcours" aria-labelledby="h-parcours">
+<h2 id="h-parcours">Parcours</h2>
+<div class="jobs">
+
+<article class="job">
+<div aria-hidden="true">
+<svg class="flow" viewBox="0 0 64 100" preserveAspectRatio="none"><path class="m" d="M28 0V12C28 38 16 38 16 64V100"/><path class="d" d="M36 0V12C36 38 48 38 48 64V100"/></svg>
+<span class="dot now at-c"></span>
+</div>
+<div class="who">
+<h3>Lead DevOps&nbsp;/ MLOps Engineer</h3>
+<p class="firm">FIDUCIAL</p>
+<p>Depuis août 2026, CDI</p>
+<p>Lyon</p>
+<p class="lanes"><span class="d">DevOps</span> <span class="m">MLOps</span></p>
+</div>
+<div class="what">
+<p class="big"><b>15+</b> <span>BE accompagnés en tant que référent technique, jusqu’à leurs objectifs : livrables et attendus.</span></p>
+<div>
+<h4>Plateforme IA</h4>
+<ul>
+<li>Pilotage de la plateforme IA interne de Fiducial</li>
+<li>Conception de l’architecture et des mécanismes ML</li>
+</ul>
+</div>
+<div>
+<h4>Pratiques DevOps</h4>
+<ul>
+<li>Mise en place des bonnes pratiques DevOps</li>
+<li>Amélioration des pipelines CI/CD et des outils existants</li>
+<li>Support technique sur les sujets Ops : infra, dev, systèmes</li>
+</ul>
+</div>
+</div>
+</article>
+
+<article class="job">
+<div aria-hidden="true">
+<svg class="flow" viewBox="0 0 64 100" preserveAspectRatio="none"><path class="m idle" d="M16 0V100"/><path class="d" d="M48 0V100"/></svg>
+<span class="dot at-d"></span>
+</div>
+<div class="who">
+<h3>Ingénieur Système et DevOps</h3>
+<p class="firm">Jacquet Metals</p>
+<p>Mai à août 2026, CDI</p>
+<p>Saint-Priest, hybride</p>
+<p class="lanes"><span class="d">DevOps</span></p>
+</div>
+<div class="what">
+<div>
+<h4>Infrastructure</h4>
+<ul>
+<li>Automatisation avec Ansible et Terraform</li>
+<li>Déploiement et administration de clusters Kubernetes (RKE2)</li>
+<li>Virtualisation sur VMware</li>
+<li>Secrets et accès avec HashiCorp Vault</li>
+</ul>
+</div>
+<div>
+<h4>Cloud AWS</h4>
+<ul>
+<li>EKS, ECS, SNS/SQS, S3 et IAM</li>
+<li>Optimisation des coûts avec Karpenter (FinOps)</li>
+</ul>
+</div>
+<div>
+<h4>Livraison continue</h4>
+<ul>
+<li>Intégration continue avec GitLab CI et Argo CD</li>
+<li>Dépôts d’artefacts avec Nexus</li>
+<li>Sécurité du code avec SonarQube</li>
+</ul>
+</div>
+<div>
+<h4>Exploitation</h4>
+<ul>
+<li>Refonte de l’architecture globale de PostgreSQL</li>
+<li>Centralisation des logs avec la stack ELK</li>
+<li>Supervision avec Zabbix, load balancing avec HAProxy</li>
+<li>Gestion de projet en méthode agile</li>
+</ul>
+</div>
+</div>
+</article>
+
+<article class="job">
+<div aria-hidden="true">
+<svg class="flow" viewBox="0 0 64 100" preserveAspectRatio="none"><path class="m" d="M16 0V100"/><path class="d" d="M48 0V100"/></svg>
+<span class="dot m at-m"></span><span class="dot at-d"></span>
+</div>
+<div class="who">
+<h3>Ingénieur MLOps&nbsp;/ DevOps</h3>
+<p class="firm">École normale supérieure de Lyon</p>
+<p>Mars à septembre 2025</p>
+<p>Lyon, sur site</p>
+<p>3 ans et 3 mois à l’ENS au total</p>
+<p class="lanes"><span class="d">DevOps</span> <span class="m">MLOps</span></p>
+</div>
+<div class="what">
+<div>
+<h4>Intelligence artificielle</h4>
+<ul>
+<li>Conception d’une architecture IA</li>
+<li>Déploiement de LLM on-premise avec vLLM</li>
+<li>Pipeline RAG et automatisation des workflows avec n8n</li>
+</ul>
+</div>
+<div>
+<h4>Plateforme</h4>
+<ul>
+<li>Conteneurisation et orchestration avec Kubernetes</li>
+<li>Routage et sécurité avec Traefik</li>
+<li>Versioning et CI/CD avec GitLab</li>
+<li>Gestion de projet</li>
+</ul>
+</div>
+</div>
+</article>
+
+</div>
+</section>
+
+<section class="band field" id="projets" aria-labelledby="h-projets">
+<h2 id="h-projets">Projets</h2>
+<div class="intro">
+<div>
+<h3>RoadTo</h3>
+<p class="tagline">Navigation et alertes routières communautaires, sans compte ni pistage. Une application Android et iOS, des relais fédérés et des cartes utilisables hors ligne.</p>
+</div>
+<div class="more">
+<p>Projet personnel commencé en octobre 2026, au stade de POC fonctionnel. Dix jobs de CI contrôlent chaque pull request, du code jusqu’au déploiement des relais sur un cluster Kubernetes éphémère.</p>
+<a href="https://github.com/msaddouki/RoadTo">Code de RoadTo sur GitHub</a>
+</div>
+</div>
+
+<div class="ci">
+<div class="step wide">
+<h4>7 contrôles en parallèle</h4>
+<ul>
+<li><b>Relais sur Kubernetes</b> <span>Chart Helm installé sur kind, deux relais répliqués, métriques Prometheus vérifiées</span></li>
+<li><b>Image Docker du relais</b> <span>Réplication de bout en bout et test de charge</span></li>
+<li><b>Dépendances</b> <span>Vulnérabilités connues avec osv-scanner, SBOM SPDX avec Syft</span></li>
+<li><b>Pipeline de données</b> <span>Python : tuiles, index de recherche et graphe routier depuis OpenStreetMap</span></li>
+<li><b>Cœur et relais de développement</b> <span>Dart : format, lockfiles, publication et réception testées</span></li>
+<li><b>Application</b> <span>Flutter : analyse statique et tests</span></li>
+<li><b>Site compagnon</b> <span>Build et tests</span></li>
+</ul>
+</div>
+<div class="step">
+<h4>3 builds</h4>
+<ul>
+<li><b>Android</b> <span>APK et bundle Play, échec si un traqueur est présent</span></li>
+<li><b>Émulateur Android</b> <span>Trajet simulé de bout en bout avec la région de Lyon</span></li>
+<li><b>iOS</b> <span>Build pour simulateur</span></li>
+</ul>
+</div>
+<div class="step">
+<h4>Livraison</h4>
+<ul>
+<li><b>À chaque merge</b> <span>APK et bundle signés avec la clé d’upload</span></li>
+<li><b>Chaque mois</b> <span>Cartes régionales reconstruites et signées en Ed25519</span></li>
+<li><b>Toutes les 3 heures</b> <span>Prix des carburants et bornes de recharge republiés</span></li>
+</ul>
+</div>
+</div>
+
+<div class="notes">
+<div>
+<h4>La vie privée testée en CI</h4>
+<p>Le pipeline échoue si l’adresse IP d’un client apparaît dans les logs des relais.</p>
+</div>
+<div>
+<h4>Prêt pour le GitOps</h4>
+<p>Les relais tournent en StatefulSet avec stockage persistant et ServiceMonitor en option. Un manifeste Argo CD est documenté.</p>
+</div>
+<div>
+<h4>Des décisions écrites</h4>
+<p>Carte, routage, guidage, identité, relais : chaque choix structurant a son ADR, relu à la fin de chaque jalon.</p>
+</div>
+</div>
+
+<div class="other">
+<h3>SubKeep</h3>
+<div>
+<p>Maquette de page d’accueil pour un outil de suivi des dépenses SaaS : contrats, renouvellements et licences inutilisées. Page statique avec mode sombre.</p>
+<a href="https://github.com/msaddouki/SubKeep">Code de SubKeep sur GitHub</a>
+</div>
+</div>
+</section>
+
+<section class="band" id="competences" aria-labelledby="h-competences">
+<h2 id="h-competences">Compétences, et où je les ai pratiquées</h2>
+<div class="table">
+<table>
+<thead><tr><th scope="col">Domaine</th><th scope="col">Jacquet Metals</th><th scope="col">ENS de Lyon</th><th scope="col">RoadTo</th></tr></thead>
+<tbody>
+<tr><th scope="row">Orchestration</th><td data-l="Jacquet Metals">Kubernetes RKE2, EKS, ECS</td><td data-l="ENS de Lyon">Kubernetes</td><td data-l="RoadTo">Helm, kind, Docker</td></tr>
+<tr><th scope="row">IA et données</th><td data-l="Jacquet Metals">PostgreSQL</td><td data-l="ENS de Lyon">vLLM, RAG, n8n</td><td data-l="RoadTo">Pipeline Python, SQLite FTS5</td></tr>
+<tr><th scope="row">CI/CD et GitOps</th><td data-l="Jacquet Metals">GitLab CI, Argo CD, Nexus, SonarQube</td><td data-l="ENS de Lyon">GitLab CI/CD</td><td data-l="RoadTo">GitHub Actions, Dependabot</td></tr>
+<tr><th scope="row">Infrastructure</th><td data-l="Jacquet Metals">Terraform, Ansible, VMware</td><td class="none" data-l="ENS de Lyon">—</td><td data-l="RoadTo">Blueprint Render</td></tr>
+<tr><th scope="row">Cloud AWS</th><td data-l="Jacquet Metals">EKS, ECS, SNS/SQS, S3, IAM, Karpenter</td><td class="none" data-l="ENS de Lyon">—</td><td class="none" data-l="RoadTo">—</td></tr>
+<tr><th scope="row">Réseau et sécurité</th><td data-l="Jacquet Metals">HashiCorp Vault, HAProxy</td><td data-l="ENS de Lyon">Traefik</td><td data-l="RoadTo">osv-scanner, SBOM, signatures Ed25519</td></tr>
+<tr><th scope="row">Observabilité</th><td data-l="Jacquet Metals">Elasticsearch, Logstash, Kibana, Zabbix</td><td class="none" data-l="ENS de Lyon">—</td><td data-l="RoadTo">Prometheus</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+
+<section class="band end" id="contact" aria-labelledby="h-contact">
+<div class="row">
+<div>
+<h2 id="h-contact">Contact</h2>
+<p>Pour parler plateforme, Kubernetes ou IA on-premise, retrouvez-moi sur GitHub.</p>
+</div>
+<a class="btn main" href="https://github.com/msaddouki">github.com/msaddouki</a>
+</div>
+<footer>
+<a href="https://github.com/msaddouki/Portfolio-msaddouki">Site statique déployé par GitHub Actions, version <span id="version">locale</span></a>
+</footer>
+</section>
+</body>
+</html>
