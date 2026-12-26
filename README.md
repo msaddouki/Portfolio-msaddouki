@@ -1,6 +1,6 @@
 # Portfolio-msaddouki
 
-Portfolio DevOps / MLOps : parcours, projets et compétences.
+Portfolio DevOps / MLOps de Mohamed SADDOUKI : parcours, projets et compétences.
 
 Adresse prévue : <https://msaddouki.github.io/Portfolio-msaddouki/>
 

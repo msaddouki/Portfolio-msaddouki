@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-<title>msaddouki, Lead DevOps / MLOps Engineer à Lyon</title>
-<meta name="description" content="Portfolio de msaddouki, Lead DevOps / MLOps Engineer à Lyon : Kubernetes, AWS, Terraform, GitLab CI, Argo CD, LLM on-premise avec vLLM et pipelines RAG.">
+<title>Mohamed SADDOUKI, Lead DevOps / MLOps Engineer à Lyon</title>
+<meta name="description" content="Portfolio de Mohamed SADDOUKI, Lead DevOps / MLOps Engineer à Lyon : Kubernetes, AWS, Terraform, GitLab CI, Argo CD, LLM on-premise avec vLLM et pipelines RAG.">
 <link rel="canonical" href="https://msaddouki.github.io/Portfolio-msaddouki/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://msaddouki.github.io/Portfolio-msaddouki/">
-<meta property="og:title" content="msaddouki, Lead DevOps / MLOps Engineer">
+<meta property="og:title" content="Mohamed SADDOUKI, Lead DevOps / MLOps Engineer">
 <meta property="og:description" content="Du cluster Kubernetes au LLM on-premise : parcours, projets et compétences.">
 <meta property="og:image" content="https://msaddouki.github.io/Portfolio-msaddouki/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -26,17 +26,18 @@
 <header class="hero">
 <div class="hero-in">
 <nav class="top" aria-label="Navigation principale">
-<a class="name" href="#parcours">msaddouki</a>
 <a href="#parcours">Parcours</a>
 <a href="#projets">Projets</a>
 <a href="#competences">Compétences</a>
 <a href="#contact">Contact</a>
 </nav>
 <div class="pitch">
-<h1>Lead DevOps&nbsp;/ MLOps Engineer</h1>
+<h1>Mohamed SADDOUKI</h1>
+<p class="role">Lead DevOps&nbsp;/ MLOps Engineer</p>
 <p class="lead">Je construis et j’automatise des plateformes, du cluster Kubernetes au LLM on-premise. Aujourd’hui chez FIDUCIAL, à Lyon, où je pilote la plateforme IA interne.</p>
 <div class="actions">
 <a class="btn main" href="#projets">Voir les projets</a>
+<a class="btn" href="https://www.linkedin.com/in/mohamed-saddouki/">LinkedIn</a>
 <a class="btn" href="https://github.com/msaddouki">GitHub</a>
 </div>
 </div>
@@ -199,7 +200,7 @@
 <p class="lanes"><span class="d">DevOps</span> <span class="m">MLOps</span></p>
 </div>
 <div class="what">
-<p class="big"><b>15+</b> <span>BE accompagnés en tant que référent technique, jusqu’à leurs objectifs : livrables et attendus.</span></p>
+<p class="big"><b>15+</b> <span>bureaux d’études accompagnés en tant que référent technique, jusqu’à leurs objectifs : livrables et attendus.</span></p>
 <div>
 <h4>Plateforme IA</h4>
 <ul>
@@ -304,11 +305,65 @@
 </div>
 </section>
 
-<section class="band field" id="projets" aria-labelledby="h-projets">
+<section class="band field infra" id="projets" aria-labelledby="h-projets">
 <h2 id="h-projets">Projets</h2>
 <div class="intro">
 <div>
-<h3>RoadTo</h3>
+<h3>Cluster K3s haute disponibilité</h3>
+<p class="tagline">Projet annuel de master 2 à l’ESGI, juillet 2025. L’infrastructure complète d’un hôpital, de la création des VM au déploiement des applications, avec un LLM servi sur place.</p>
+<p class="more"><a href="https://gitlab.com/esgi244149/m2-projet-annuel">Code du cluster K3s sur GitLab</a></p>
+</div>
+<figure class="arch">
+<div class="tiers">
+<div class="tier one"><p class="node w"><b>IP virtuelle</b> <span>Keepalived</span></p></div>
+<div class="tier two"><p class="node y"><b>HAProxy 1</b> <span>actif</span></p><p class="node y"><b>HAProxy 2</b> <span>secours</span></p></div>
+<div class="tier three"><p class="node b"><b>Serveur 1</b> <span>API, etcd</span></p><p class="node b"><b>Serveur 2</b> <span>API, etcd</span></p><p class="node b"><b>Serveur 3</b> <span>API, etcd</span></p></div>
+<div class="tier three"><p class="node o"><b>Worker 1</b> <span>Longhorn</span></p><p class="node o"><b>Worker 2</b> <span>Longhorn</span></p><p class="node o"><b>Worker 3</b> <span>Longhorn</span></p></div>
+</div>
+<p class="node w siem"><b>Wazuh</b> <span>SIEM, avec un agent sur les 8 autres VM</span></p>
+<figcaption>Les 9 VM sur Proxmox, créées par Terraform et configurées par Ansible</figcaption>
+</figure>
+</div>
+
+<div class="ci four">
+<div class="step">
+<h4>validate</h4>
+<p>Terraform validé, après fmt et tflint en pre-commit</p>
+</div>
+<div class="step">
+<h4>plan</h4>
+<p>Le plan Terraform est calculé avant tout changement</p>
+</div>
+<div class="step">
+<h4>apply</h4>
+<p>Les VM sont clonées d’un template et initialisées par cloud-init</p>
+</div>
+<div class="step">
+<h4>configure</h4>
+<p>Ansible installe les load balancers, K3s, Longhorn et Wazuh</p>
+</div>
+</div>
+
+<div class="notes">
+<div>
+<h4>LLM on-premise</h4>
+<p>vLLM sert Llama 3.3 70B quantifié sur deux GPU, avec Open WebUI comme interface et Traefik en entrée. Prometheus et Grafana suivent les GPU.</p>
+</div>
+<div>
+<h4>Applications sur le cluster</h4>
+<p>Deux API Node.js, administrative et médicale, avec MySQL et MongoDB, déployées par manifestes Kubernetes.</p>
+</div>
+<div>
+<h4>Fronts sur AWS</h4>
+<p>Buckets S3 privés et chiffrés derrière CloudFront. L’état Terraform est stocké sur S3, avec une table de verrou DynamoDB.</p>
+</div>
+</div>
+</section>
+
+<section class="band field" aria-labelledby="h-roadto">
+<div class="intro end-row">
+<div>
+<h3 id="h-roadto">RoadTo</h3>
 <p class="tagline">Navigation et alertes routières communautaires, sans compte ni pistage. Une application Android et iOS, des relais fédérés et des cartes utilisables hors ligne.</p>
 </div>
 <div class="more">
@@ -377,15 +432,15 @@
 <h2 id="h-competences">Compétences, et où je les ai pratiquées</h2>
 <div class="table">
 <table>
-<thead><tr><th scope="col">Domaine</th><th scope="col">Jacquet Metals</th><th scope="col">ENS de Lyon</th><th scope="col">RoadTo</th></tr></thead>
+<thead><tr><th scope="col">Domaine</th><th scope="col">Jacquet Metals</th><th scope="col">ENS de Lyon</th><th scope="col">Cluster K3s</th><th scope="col">RoadTo</th></tr></thead>
 <tbody>
-<tr><th scope="row">Orchestration</th><td data-l="Jacquet Metals">Kubernetes RKE2, EKS, ECS</td><td data-l="ENS de Lyon">Kubernetes</td><td data-l="RoadTo">Helm, kind, Docker</td></tr>
-<tr><th scope="row">IA et données</th><td data-l="Jacquet Metals">PostgreSQL</td><td data-l="ENS de Lyon">vLLM, RAG, n8n</td><td data-l="RoadTo">Pipeline Python, SQLite FTS5</td></tr>
-<tr><th scope="row">CI/CD et GitOps</th><td data-l="Jacquet Metals">GitLab CI, Argo CD, Nexus, SonarQube</td><td data-l="ENS de Lyon">GitLab CI/CD</td><td data-l="RoadTo">GitHub Actions, Dependabot</td></tr>
-<tr><th scope="row">Infrastructure</th><td data-l="Jacquet Metals">Terraform, Ansible, VMware</td><td class="none" data-l="ENS de Lyon">—</td><td data-l="RoadTo">Blueprint Render</td></tr>
-<tr><th scope="row">Cloud AWS</th><td data-l="Jacquet Metals">EKS, ECS, SNS/SQS, S3, IAM, Karpenter</td><td class="none" data-l="ENS de Lyon">—</td><td class="none" data-l="RoadTo">—</td></tr>
-<tr><th scope="row">Réseau et sécurité</th><td data-l="Jacquet Metals">HashiCorp Vault, HAProxy</td><td data-l="ENS de Lyon">Traefik</td><td data-l="RoadTo">osv-scanner, SBOM, signatures Ed25519</td></tr>
-<tr><th scope="row">Observabilité</th><td data-l="Jacquet Metals">Elasticsearch, Logstash, Kibana, Zabbix</td><td class="none" data-l="ENS de Lyon">—</td><td data-l="RoadTo">Prometheus</td></tr>
+<tr><th scope="row">Orchestration</th><td data-l="Jacquet Metals">Kubernetes RKE2, EKS, ECS</td><td data-l="ENS de Lyon">Kubernetes</td><td data-l="Cluster K3s">K3s HA, Longhorn, Docker</td><td data-l="RoadTo">Helm, kind, Docker</td></tr>
+<tr><th scope="row">IA et données</th><td data-l="Jacquet Metals">PostgreSQL</td><td data-l="ENS de Lyon">vLLM, RAG, n8n</td><td data-l="Cluster K3s">vLLM, Open WebUI, MySQL, MongoDB</td><td data-l="RoadTo">Pipeline Python, SQLite FTS5</td></tr>
+<tr><th scope="row">CI/CD et GitOps</th><td data-l="Jacquet Metals">GitLab CI, Argo CD, Nexus, SonarQube</td><td data-l="ENS de Lyon">GitLab CI/CD</td><td data-l="Cluster K3s">GitLab CI, pre-commit</td><td data-l="RoadTo">GitHub Actions, Dependabot</td></tr>
+<tr><th scope="row">Infrastructure</th><td data-l="Jacquet Metals">Terraform, Ansible, VMware</td><td class="none" data-l="ENS de Lyon">—</td><td data-l="Cluster K3s">Terraform, Ansible, Proxmox, cloud-init</td><td data-l="RoadTo">Blueprint Render</td></tr>
+<tr><th scope="row">Cloud AWS</th><td data-l="Jacquet Metals">EKS, ECS, SNS/SQS, S3, IAM, Karpenter</td><td class="none" data-l="ENS de Lyon">—</td><td data-l="Cluster K3s">S3, CloudFront, DynamoDB</td><td class="none" data-l="RoadTo">—</td></tr>
+<tr><th scope="row">Réseau et sécurité</th><td data-l="Jacquet Metals">HashiCorp Vault, HAProxy</td><td data-l="ENS de Lyon">Traefik</td><td data-l="Cluster K3s">HAProxy, Keepalived, Traefik, Wazuh</td><td data-l="RoadTo">osv-scanner, SBOM, signatures Ed25519</td></tr>
+<tr><th scope="row">Observabilité</th><td data-l="Jacquet Metals">Elasticsearch, Logstash, Kibana, Zabbix</td><td class="none" data-l="ENS de Lyon">—</td><td data-l="Cluster K3s">Prometheus, Grafana</td><td data-l="RoadTo">Prometheus</td></tr>
 </tbody>
 </table>
 </div>
@@ -396,9 +451,12 @@
 <div class="row">
 <div>
 <h2 id="h-contact">Contact</h2>
-<p>Pour parler plateforme, Kubernetes ou IA on-premise, retrouvez-moi sur GitHub.</p>
+<p>Pour parler plateforme, Kubernetes ou IA on-premise, écrivez-moi sur LinkedIn.</p>
 </div>
-<a class="btn main" href="https://github.com/msaddouki">github.com/msaddouki</a>
+<div class="actions">
+<a class="btn main" href="https://www.linkedin.com/in/mohamed-saddouki/">LinkedIn</a>
+<a class="btn" href="https://github.com/msaddouki">GitHub</a>
+</div>
 </div>
 <footer>
 <a href="https://github.com/msaddouki/Portfolio-msaddouki">Site statique déployé par GitHub Actions, version <span id="version">locale</span></a>
